@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 Future<void> main() async {
@@ -9,7 +9,7 @@ Future<void> main() async {
   final isConfigured = supabaseUrl.isNotEmpty && supabaseKey.isNotEmpty;
 
   if (isConfigured) {
-    await Supabase.initialize(url: supabaseUrl, anonKey: supabaseKey);
+    await Supabase.initialize(url: supabaseUrl, publishableKey: supabaseKey);
   }
 
   runApp(MyApp(isSupabaseConfigured: isConfigured));
